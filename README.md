@@ -13,29 +13,38 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.  Open Autodesk Fusion 360, select the Design workspace, and create a new component.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+<img width="490" height="747" alt="Screenshot 2026-12-05 132907" src="https://github.com/user-attachments/assets/1694294f-be60-4077-83cc-59851af2706a" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2.  Select the Front Plane (XY Plane) and click on Create Sketch.
+3.  Using the Line and Arc tools, draw the outer profile of the component, including the
+upper rounded portion, side extensions and lower curved portions.
+4.  Use the Circle tool to draw the circular profile at the top of the component.
+5.  Draw the two smaller circular profiles at the bottom and the circular profile on the leftside extension.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+<img width="308" height="476" alt="Screenshot 2026-12-05 132931" src="https://github.com/user-attachments/assets/026fb4c7-f276-4de9-9c6a-d543fcd02c62" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+6.  Use the Trim tool to remove unwanted sketch lines and ensure that the outer profile is properly connected.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+<img width="337" height="410" alt="Screenshot 2026-12-05 132950" src="https://github.com/user-attachments/assets/60ae7095-70e1-4c5f-8ac9-d1c859fffddb" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7.  Apply the required dimensions and geometric constraints to the sketch using the
+Dimension and Constraint tools.
+8.  Finish the sketch and select Extrude (E) to give the component the required thickness.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+<img width="410" height="250" alt="Screenshot 2026-12-05 133005" src="https://github.com/user-attachments/assets/3ddfa0cb-2f04-4a3c-a163-f55669cfff61" />
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+9.  Select the top circular profile and use the Extrude Cut option to create the upper
+through-hole.
+10. Repeat the cutting operation for the two bottom circular profiles and the left-side
+circular hole.
+11. Create a new sketch on the front face of the component to design the central cut-out.
+12. Draw the central gear-like profile using a combination of lines, arcs and circles.
+13. Use the Extrude Cut command to remove the material inside the central profile.
+14. Apply the required Fillet tool to round the selected edges and smoothen the component.
+15. Finally, inspect the completed 3D model from different viewing angles, save the design
+and verify that all holes and cut-outs are properly created.
 
 
 ## SKETCHS
